@@ -1,0 +1,31 @@
+{
+  "title": "Kazarin-Sangroniz Coprime Factorization Conjugacy-Class Conjecture (Kourovka Notebook Problem 14.44, 1999): Character-Free Gallagher Theorem, Semidirect & Nilpotent Resolutions, and Archive 11.43 Sharpness",
+  "upload_type": "software",
+  "description": "<p>Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide) for Problem 14.44 of the Kourovka Notebook (L. S. Kazarin and J. Sangroniz, 1999; FormalConjectures/Kourovka/14_44.lean): establishes exact order multiplicativity |G| = |A||B| for coprime subgroup factorizations G = AB, proves P. X. Gallagher's 1970 conjugacy-class inequality k(G) <= k(N) k(G/N) without character theory via coset-centralizer Burnside fibre counting, resolves Kourovka 14.44 unconditionally whenever A or B is normal in G (all coprime semidirect factorizations), proves exact equality k(G) = k(A) k(B) for commuting factors and for all finite nilpotent groups, and certifies necessity of coprimality via Archive 11.43 (D_30 of order 60 = 6 * 10 with k(G) = 18 > 3 * 4 = 12).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.GR"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601138",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/kourovka-14-44-kazarin-sangroniz-coprime-factorization-classes",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
