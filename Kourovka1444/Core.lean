@@ -17,7 +17,7 @@ public import Mathlib.Tactic.Ring
 
 open scoped Pointwise
 
-namespace Kourovka.«14.44»
+namespace Kourovka.P14_44
 
 section
 variable {G : Type*} [Group G] {A B : Subgroup G}
@@ -485,4 +485,4 @@ theorem exists_mul_univ_not_le_without_coprime :
 
 end Sharp
 
-end Kourovka.«14.44»
+end Kourovka.P14_44

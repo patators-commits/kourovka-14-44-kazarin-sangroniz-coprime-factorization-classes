@@ -2,13 +2,13 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "Kourovka.«14.44».card_eq_mul_of_mul_univ_coprime",
-    "Kourovka.«14.44».gallagher_conjClasses_le_mul_quotient",
-    "Kourovka.«14.44».kourovka_14_44.variants.normal_left",
-    "Kourovka.«14.44».kourovka_14_44.variants.normal_right",
-    "Kourovka.«14.44».kourovka_14_44.variants.commuting_factors_eq",
-    "Kourovka.«14.44».kourovka_14_44.variants.nilpotent_eq",
-    "Kourovka.«14.44».exists_mul_univ_not_le_without_coprime"
+    "Kourovka.P14_44.card_eq_mul_of_mul_univ_coprime",
+    "Kourovka.P14_44.gallagher_conjClasses_le_mul_quotient",
+    "Kourovka.P14_44.kourovka_14_44.variants.normal_left",
+    "Kourovka.P14_44.kourovka_14_44.variants.normal_right",
+    "Kourovka.P14_44.kourovka_14_44.variants.commuting_factors_eq",
+    "Kourovka.P14_44.kourovka_14_44.variants.nilpotent_eq",
+    "Kourovka.P14_44.exists_mul_univ_not_le_without_coprime"
   ],
   "definition_names": [],
   "permitted_axioms": [

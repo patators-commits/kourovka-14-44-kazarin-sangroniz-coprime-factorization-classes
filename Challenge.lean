@@ -17,7 +17,7 @@ public import Mathlib.Tactic.Ring
 
 open scoped Pointwise
 
-namespace Kourovka.«14.44»
+namespace Kourovka.P14_44
 
 /-- **Exact Order Multiplicativity of Coprime Subgroup Factorizations:**
 if `G = A B` (`(A : Set G) * (B : Set G) = Set.univ`) for subgroups `A, B` of coprime orders in a
@@ -91,4 +91,4 @@ theorem exists_mul_univ_not_le_without_coprime :
         Nat.card (ConjClasses A) * Nat.card (ConjClasses B) < Nat.card (ConjClasses G) := by
   sorry
 
-end Kourovka.«14.44»
+end Kourovka.P14_44
